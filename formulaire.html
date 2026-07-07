@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <title>FICHE DE RENSEIGNEMENT</title>
+    </head> 
+    <body>
+        <h2><center><u>FICHE RENSEIGNEMENT</u></center></h2>
+        <fieldset style="margin:auto; border: solid; width: 45%;">
+        <h1><u>Fiche de RENSEIGNEMENT</u></h1>
+        <form>
+            <tr>
+                <td>Nom:</td>
+                <input type="text" name="nom">
+                <td>Prénom:</td>
+                <input type="text" nam="prenom"> 
+            </tr>
+            <br><br>
+            <tr>
+                <td>Mot de passe</td>
+                <input size="9" type="password" name="mot_de_passe">
+            </tr>
+            <br>
+            <p>Vous faites le brevet de technicien supérieur en : 
+                <input type="radio" name="brevet" value="informatique" checked>Informatique
+                <input type="radio" name="brevet" value="comptabilite">Comptabilité
+                <input type="radio" name="brevet" value="BTP">BTP 
+            </p>
+            <p>Quel est votre dicipline préférée ? 
+                <select id="discipline" name="dicipline">
+                    <option>value="Programmation" </option>
+                    <option>Bureautique</option>
+                    <option>Maçonnerie</option>
+                    <option>Fiscalité</option>
+                    <option>Mathématiques</option>
+                    <option>Langues</option>
+                    <option>Economie</option>
+                    <option>Physique</option>
+                </select>
+                <br>
+                <p>Vous vous  êtes inscrit(e)s en: <br>
+                    <input type="checkbox" name="inscription" value="DEUG" checked> DEUG <br>
+                    <input type="checkbox" name="inscription" value="BTS"> BTS <br>
+                    <input type="checkbox" name="inscription" value="IUT"> IUT <br>
+                    <input type="checkbox" name="inscription" value="AUTRE"> AUTRE
+                </p>
+                <p>Ecrivez ci-dessous le sujet de votre projet informatique : </p>
+                <textarea name="object" cols="55" rows="8">Voici mon projet d'option informatique</textarea>
+                <br>
+            <input type="reset" value="Effacer">
+            <input type="submit" value="Valider">
+        </form>
+    </fieldset>
+    </body>
+</html>
